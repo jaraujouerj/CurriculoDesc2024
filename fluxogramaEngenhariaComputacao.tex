@@ -179,7 +179,7 @@
   \disciplina{basico}{3}{4}{\ProbEstCod}{\ProbEstSName}	{\ProbEstCred}{ProbEst} % Probabilidade e Estatística
 
   %disciplinas de outros departamentos da engenharia
-  \disciplina{industrial}{10}{3}{\AdmCod}	    {\AdmSName}	      {\AdmCred}		{Adm} % Administração
+  \disciplina{industrial}{9}{3}{\AdmCod}	    {\AdmSName}	      {\AdmCred}		{Adm} % Administração
   \disciplina{eletrica}{5}{5}	{\CCCCod}	      {\CCCSName}		    {\CCCCred}		{CCC} % Circuitos em corrente Conínua
   \disciplina{eletrica}{6}{5}{\CCACod}	      {\CCASName}		    {\CCACred}		{CCA} % Circuitos em Corrente Alternada
   \disciplina{industrial}{8}{1}{\EmpreCod}    {\EmpreSName}     {\EmpreCred}  {Empre} % Empreendedorismo
@@ -199,7 +199,7 @@
   \disciplina{desc}{6}{3} {\EngSistACod}	{\EngSistASName}{\EngSistACred}{EngSistA} % Engenharia de Sistemas A
   \disciplina{desc}{8}{3} {\AnaProjSistCod}	{\AnaProjSistSName}{\AnaProjSistCred}{AnaProjSist} % Sistemas de Informação
   \disciplina{desc}{7}{3} {\ProjBDCod}	{\ProjBDSName}{\ProjBDCred}{EngSistB}   % Projeto de BD
-  \disciplina{extensao}{9}{3} {\EstSupCod}	{\EstSupSName}{\EstSupCred}{EstSup} % Estágio Supervisionado
+  %\disciplina{extensao}{9}{3} {\EstSupCod}	{\EstSupSName}{\EstSupCred}{EstSup} % Estágio Supervisionado
   \disciplina{desc}{2}{1} {\EstrInfCod}	{\EstrInfSName}{\EstrInfCred}{EstrInf}  % Estruturas de Informação
   \disciplina{desc}{5}{3} {\FundCompCod}	{\FundCompSName}{\FundCompCred}{FundComp} % Fundamentos de Computadores
   \disciplina{desc}{5}{2} {\ICCod}	{\ICSName}{\ICCred}{IC}                     % Inteligência Computacional I
@@ -223,7 +223,6 @@
   %eletivas
   \disciplina{eletiva}{9}{2} {\EletACod}	{Eletiva Restrita}{\EletACred}{EA}
   \disciplina{eletiva}{10}{2}{\EletACod}	{Eletiva Restrita}{\EletACred}{EB}
-  %\disciplina{eletiva}{10}{3}{\EletACod}	{Eletiva Restrita}{\EletACred}{EC}
 
   %ligação com pre-requititos
   % Uma linha direta para o próximo bloco
@@ -327,11 +326,8 @@
     \draw [->, thick]
     ($(#2.west)  $)  -| ($ (#1.west) -(2mm,4mm)$) -- ($(#1.west) -(0,4mm)  $);}
 
-  %\trava {ETS}{94 cred}
-  %\trava {EA}{150 cred}
-  %\trava {EB}{150 cred}
-  %\trava {EC}{150 cred}
-  \trava {EstSup}{140 cred}
+
+  %\trava {EstSup}{140 cred}
   \trava {ProjA}{150 cred}
 
 
