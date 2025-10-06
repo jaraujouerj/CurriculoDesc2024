@@ -199,7 +199,7 @@
   \disciplina{desc}{6}{3} {\EngSistACod}	{\EngSistASName}{\EngSistACred}{EngSistA} % Engenharia de Sistemas A
   \disciplina{desc}{8}{3} {\AnaProjSistCod}	{\AnaProjSistSName}{\AnaProjSistCred}{AnaProjSist} % Sistemas de Informação
   \disciplina{desc}{7}{3} {\ProjBDCod}	{\ProjBDSName}{\ProjBDCred}{EngSistB}   % Projeto de BD
-  %\disciplina{extensao}{9}{3} {\EstSupCod}	{\EstSupSName}{\EstSupCred}{EstSup} % Estágio Supervisionado
+  \disciplina{extensao}{9}{4} {\EstSupCod}	{\EstSupSName}{\EstSupCred}{EstSup} % Estágio Supervisionado
   \disciplina{desc}{2}{1} {\EstrInfCod}	{\EstrInfSName}{\EstrInfCred}{EstrInf}  % Estruturas de Informação
   \disciplina{desc}{5}{3} {\FundCompCod}	{\FundCompSName}{\FundCompCred}{FundComp} % Fundamentos de Computadores
   \disciplina{desc}{5}{2} {\ICCod}	{\ICSName}{\ICCred}{IC}                     % Inteligência Computacional I
@@ -313,9 +313,9 @@
 
   % Período 7
   \pre[red]				  {SO}		{ProgPara}  {-3}{3}{0}{1}{0}
-  \pre[red]		{SO}		{Control}   {-4}{5}{0}{1}{0}
-  \prereq[olive]  {Telep} {Sredes}
-  \prereq[blue]       {EngSistB}{AnaProjSist}
+  \pre[red]		      {SO}		{Control}   {-4}{5}{0}{1}{0}
+  \prereq[olive]    {Telep} {Sredes}
+  \prereq[blue]     {EngSistB}{AnaProjSist}
 
   % % Período 9
   \prereq				{ProjA}		{ProjB}
@@ -327,7 +327,7 @@
     ($(#2.west)  $)  -| ($ (#1.west) -(2mm,4mm)$) -- ($(#1.west) -(0,4mm)  $);}
 
 
-  %\trava {EstSup}{140 cred}
+  \trava {EstSup}{140 cred}
   \trava {ProjA}{150 cred}
 
 
