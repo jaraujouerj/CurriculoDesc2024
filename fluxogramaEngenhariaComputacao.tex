@@ -221,8 +221,8 @@
   \disciplina{extensao}{3}{1} {\ExtCod}	{\ExtSName}{\ExtCred}{Ext}              % Projetos de Extensão
 
   %eletivas
-  \disciplina{eletiva}{9}{2} {\EletACod}	{Eletiva Restrita}{\EletACred}{EA}
-  \disciplina{eletiva}{10}{2}{\EletACod}	{Eletiva Restrita}{\EletACred}{EB}
+  \disciplina{eletiva}{9}{2} {\EletACod}	{Eletiva Definida}{\EletACred}{EA}
+  \disciplina{eletiva}{10}{2}{\EletACod}	{Eletiva Definida}{\EletACred}{EB}
 
   %ligação com pre-requititos
   % Uma linha direta para o próximo bloco
@@ -449,7 +449,7 @@
     compreende um total de \the\value{thoras} horas,  \the\value{cred} créditos, sendo:
     \begin{enumerate}[label=\alph*)] % isso gera a), b), c), etc.
       \item \the\value{hTotaisDiscObrigComDiscExt} horas, equivalentes a {\inteval{\the\value{hTotaisDiscObrigComDiscExt} / 15}} créditos em disciplinas obrigatórias, sendo \the\value{hDiscExtensao} horas, \the\value{credDiscExtensao} créditos, de disciplinas obrigatórias com carga horária de Extensão;
-      \item um mínimo de \the\value{hEletivas} horas, \the\value{credEletivas} créditos em disciplinas eletivas restritas;
+      \item um mínimo de \the\value{hEletivas} horas, \the\value{credEletivas} créditos em disciplinas eletivas definidas;
       \item um mínimo de \the\value{horasACE} horas em Atividades Curriculares de Extensão (ACE);
       \item um mínimo de \the\value{hACC} horas em Atividades Curriculares Complementares (ACC).
     \end{enumerate}
