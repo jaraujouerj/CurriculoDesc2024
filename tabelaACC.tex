@@ -1,0 +1,128 @@
+\documentclass[oneside,envcountsame,envcountchap,openany]{svmono}
+\include{dados.tex}
+
+\usepackage[top=1in,left=2.5cm,bottom=1in,right=2.5cm]{geometry}
+% Pacotes de tabelas e cores
+\usepackage[table]{xcolor}  % para tabelas coloridas
+\usepackage{tabularx}		% para tabelas com largura automática
+\usepackage{longtable}		% para tabelas longas
+\usepackage{makecell}     % para tabelas com células mescladas
+\usepackage{spreadtab}	    % para tabelas com cálculos
+\usepackage{array}  % para tabelas com colunas de largura variável
+\usepackage{booktabs}		% para tabelas com linhas horizontais
+\usepackage{multirow}		 % para tabelas com multiplas linhas
+\usepackage{caption}
+\usepackage{xspace}			% para espaçamento automático
+\usepackage{tikz}			% para gráficos e desenhos
+\usetikzlibrary{calc}		% para cálculos em gráficos
+
+% Definição de comandos personalizados
+% Definição de ordinal masculino e feminino
+\usepackage{etoolbox} % para garantir compatibilidade em várias situações
+
+\DeclareRobustCommand{\subsup}[1]{%
+  \textsuperscript{%
+    \tikz[baseline=(char.base)]{
+      \node[inner sep=0.5pt, anchor=base] (char) {\textnormal{#1}};
+      \draw[line width=0.3pt, yshift=-0.2ex]
+        ($(char.south west)!0.15!(char.south east)$) --
+        ($(char.south west)!0.85!(char.south east)$);
+    }%
+  }%
+}
+
+\DeclareRobustCommand{\ordm}[1]{#1\subsup{o}} % ordinal masculino
+\DeclareRobustCommand{\ordf}[1]{#1\subsup{a}} % ordinal feminino
+\begin{document}
+
+\section{Atividades Complementares}
+
+As Atividades Complementares constituem componente curricular obrigatório, conforme disposto no Artigo~\ordm{9} das \textit{Diretrizes Curriculares Nacionais para os cursos de graduação na área da Computação} (Anexo~\ref{cne2016}). Têm por finalidade ampliar e enriquecer a formação dos discentes, reconhecendo experiências acadêmicas, científicas, culturais e profissionais desenvolvidas ao longo da graduação.
+
+Tais atividades visam valorizar percursos formativos realizados em diferentes contextos, inclusive fora do ambiente acadêmico, desde que avaliados e aprovados pela Coordenação do Curso. Podem ser desenvolvidas tanto no âmbito da universidade quanto em instituições externas, abrangendo ambientes sociais, técnico-científicos ou profissionais.
+
+No curso de Engenharia de Computação da UERJ, os estudantes deverão integralizar uma carga horária mínima de \hACC horas em Atividades Complementares, as quais poderão ser desenvolvidas ao longo de todo o curso, inclusive durante os períodos de recesso acadêmico, e deverão ser concluídas até a aprovação na última disciplina obrigatória da matriz curricular.
+
+Serão admitidas diversas modalidades de atividades de natureza acadêmica, científica, cultural ou profissional, conforme especificado na Tabela~\ref{tab:atividades-complementares}. A carga horária atribuída para fins de cumprimento das Atividades Complementares não guarda correspondência direta com a carga horária efetivamente desempenhada pelo discente em cada atividade. Cada modalidade contempla um valor fixo de atribuição horária, bem como limites máximos de aproveitamento, definidos pela Coordenação do Curso.
+
+Essa sistemática visa assegurar a uniformidade dos critérios de validação, garantindo equidade entre os estudantes e preservando o caráter complementar dessas atividades em relação à formação acadêmica formal. Assim, mesmo que a carga horária real de uma atividade seja superior, apenas a fração previamente estipulada será considerada, de modo a manter a coerência e o equilíbrio do projeto pedagógico do curso.
+
+Todas as atividades deverão ser devidamente comprovadas mediante documentação específica e submetidas à apreciação da Coordenação do Curso, que será responsável por sua análise, validação e registro. Ressalta-se que nenhuma atividade poderá ser simultaneamente utilizada para o cumprimento de outros componentes curriculares obrigatórios ou eletivos.
+
+Casos omissos ou situações não previstas neste regulamento serão analisados pela Coordenação do Curso, que poderá deliberar \textit{ad referendum} do Colegiado.
+
+
+\renewcommand{\arraystretch}{2}
+\rowcolors{2}{gray!10}{white}
+\begin{small}
+  \begin{longtable}{m{5.6cm}m{2cm}c m{6.2cm}}
+    \caption{Atividades Complementares}
+    \label{tab:atividades-complementares}                                                                                                                            \\
+    \hline
+    \rowcolor{gray!20}
+    \centering\textbf{Atividade}                                                                                                &
+    \parbox[c]{2cm}{\centering\textbf{Carga}                                                                                                                         \\\textbf{Horária}\vspace{2pt}} &
+    \parbox[c]{2.4cm}{\centering\textbf{Máximo}                                                                                                                      \\\textbf{Aproveitável}\vspace{2pt}} &
+    \center{\textbf{Comprovante}}                                                                                                                                    \\
+    \endfirsthead
+
+    \rowcolor{gray!20}
+    \centering\textbf{Atividade}                                                                                                &
+    \parbox[c]{2cm}{\centering\textbf{Carga}                                                                                                                         \\\textbf{Horária}\vspace{2pt}} &
+    \parbox[c]{2.4cm}{\centering\textbf{Máximo}                                                                                                                      \\\textbf{Aproveitável}\vspace{2pt}} &
+    \center{\textbf Comprovante}                                                                                                                                     \\
+    %\hline
+    \endhead
+
+    \multicolumn{4}{r}{\small\itshape Continuação na próxima página}
+    \endfoot
+
+    \bottomrule
+    \endlastfoot
+    \hline
+    Disciplinas eletivas em outras áreas do conhecimento.                                                                       & \parbox[t]{2cm}{\centering 20h por \\disciplina}\vspace{4pt}& 40h &
+    Apresentação de histórico escolar oficial ou declaração da IES atestando a aprovação, anexando o programa da disciplina e bibliografia.                          \\
+    \hline
+    Participação em cursos extracurriculares, presenciais ou a distância, relacionados à área de formação.                      & \parbox[t]{2cm}{\centering 10h     \\por curso}\vspace{4pt}&    20h  & Certificado de conclusão do curso, com carga horária e conteúdo programático            \\
+    \hline
+    Participação como monitor ou tutor em disciplinas.
+                                                                                                                                &
+    \parbox[t]{2cm}{\centering 10h por                                                                                                                               \\semestre}\vspace{4pt}& 30h & Declaração do professor responsável pela disciplina, com carga horária e atividades desenvolvidas                     \\
+    \hline
+    Realização de curso regular de
+    língua estrangeira concomitante
+    ao curso de Engenharia de Computação.
+                                                                                                                                & \parbox[t]{2cm}{\centering 10h por \\semestre}\vspace{4pt}& 30h & Certificado de conclusão do curso, com carga horária e conteúdo programático                                          \\
+    \hline
+    Envolvimento com projetos de iniciação científica ou tecnológica;                                                           & \parbox[t]{2cm}{\centering 10h por \\semestre}\vspace{4pt}& 20h &Declaração do coordenador do
+    projeto/programa atestando a
+    carga horária realizada.                                                                                                                                         \\
+    \hline
+    Participação em congressos, seminários, simpósios e demais eventos técnico-científicos.                                     & \parbox[t]{2cm}{\centering 1h por  \\evento}\vspace{4pt}& 10h &Certificado de participação ou declaração da instituição organizadora, com carga horária e conteúdo programático      \\
+    \hline
+    Participação em competições de programação, maratonas de programação e desenvolvimento de soluções ou inovação tecnológica. & \parbox[t]{2cm}{\centering 5h por  \\evento}\vspace{4pt}& 15h &  Certificado de participação e descrição do desafio ou projeto                                                                                                           \\
+    \hline
+    Participação em congressos, seminários, simpósios e demais eventos técnico-científicos.                                     & \parbox[t]{2cm}{\centering 1h por  \\evento}\vspace{4pt}& 10h &Certificado de participação ou declaração da instituição organizadora, com carga horária e conteúdo programático      \\
+    \hline
+    Publicação de artigos ou outros trabalhos acadêmicos.
+                                                                                                                                & \parbox[t]{2cm}{\centering 4h por  \\publicação}\vspace{4pt}& 20h & Cópia do artigo publicado ou aceito para publicação, com comprovação de autoria e carga horária correspondente        \\
+    \hline
+
+    Participação em órgãos colegiados e comissões institucionais como representante discente.
+                                                                                                                                & \parbox[t]{2cm}{\centering 5h por  \\semestre}\vspace{4pt}& 15h & Declaração da instituição atestando a participação, com carga horária e atividades desenvolvidas                      \\
+    \hline
+    Envolvimento em empresas juniores, incubadoras, startups ou outras iniciativas de empreendedorismo e inovação.
+                                                                                                                                & \parbox[t]{2cm}{\centering 5h por  \\semestre}\vspace{4pt}& 20h &Declaração da empresa ou instituição atestando a participação, com carga horária e atividades desenvolvidas           \\
+    \hline
+    Participação em atividades de formação em gestão e liderança, como cursos e workshops sobre liderança, gestão de equipes e projetos.
+                                                                                                                                & \parbox[t]{2cm}{\centering 5h por  \\semestre}\vspace{4pt}& 20h & Declaração da instituição atestando a participação, com carga horária e conteúdo programático                         \\
+    \hline
+    Participação, como ouvinte, na
+    defesa de monografias de
+    graduação, dissertações de mestrado e teses de doutorado relacionados à Engenharia de Computação.
+                                                                                                                                & \parbox[t]{2cm}{\centering 1h por  \\defesa}\vspace{4pt}& 5h &Registro de presença ou declaração do orientador  e data da defesa                                  \\
+    \hline
+    Participação em grupos de pesquisa ou laboratórios de pesquisa vinculados ao curso.                                         & \parbox[t]{2cm}{\centering 5h por  \\semestre}\vspace{4pt}&  20h & Declaração do coordenador do grupo/laboratório atestando a participação, com carga horária e atividades desenvolvidas \\
+  \end{longtable}
+\end{small}
+\end{document}
